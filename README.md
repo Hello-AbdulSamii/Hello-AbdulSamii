@@ -5,7 +5,7 @@
 I build production LLM, RAG and automation systems with Python, FastAPI, PostgreSQL and Qdrant.
 
 📍 Islamabad, Pakistan. Open to relocation (UAE / Gulf / Europe) and remote work.
-🔗 [LinkedIn](https://www.linkedin.com/in/abdulsami-56a71224a)
+🔗 [LinkedIn](https://www.linkedin.com/in/abdul-sami-56a71224a)
 
 ## Selected work
 
