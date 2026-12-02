@@ -4,7 +4,7 @@ I turn messy documents, websites and workflows into **AI systems people actually
 
 **Open to AI Engineer roles** in the UAE, Gulf, Europe, Pakistan or remote. **Available immediately.**
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abdul-sami-56a71224a)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hello-abdulsamii)
 
 ## Flagship work
 
